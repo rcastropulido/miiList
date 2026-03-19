@@ -1,0 +1,20 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+         
+    <modelVersion>4.0.0</modelVersion>
+  
+    <groupId>com.miiList</groupId>
+    <artifactId>miiList</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+  
+    <name>miiList</name>
+    
+    <modules>
+        <module>miiList-common</module>
+    
+        <module>miiList-product</module>
+        <module>miiList-order</module>
+    </modules>  
+</project>

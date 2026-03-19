@@ -1,0 +1,9 @@
+services:
+    
+  product-service:
+    environment:
+      - SPRING_PROFILES_ACTIVE=pro
+      
+  order-service:
+    environment:
+      - SPRING_PROFILES_ACTIVE=pro  
